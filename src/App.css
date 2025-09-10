@@ -1,0 +1,15 @@
+.app {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  padding: 0.5rem;
+}
+
+.toolbar {
+  display: flex;
+  gap: 0.5rem;
+}
+
+canvas {
+  border: 1px solid #ccc;
+}
